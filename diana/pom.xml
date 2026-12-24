@@ -24,6 +24,13 @@
             <groupId>org.jnosql.diana</groupId>
             <artifactId>mongodb-driver</artifactId>
             <version>0.0.6</version>
+            <!-- Embedded MongoDB for tests only: not used here and brings vulnerable libraries -->
+            <exclusions>
+                <exclusion>
+                    <groupId>de.flapdoodle.embed</groupId>
+                    <artifactId>de.flapdoodle.embed.mongo</artifactId>
+                </exclusion>
+            </exclusions>
         </dependency>
     </dependencies>
 
